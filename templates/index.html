@@ -11,7 +11,7 @@
   <meta name="theme-color" content="#0a0a0f" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="/static/manifest.json">
   <link rel="apple-touch-icon" href="/static/icons/icon-192.png">
-  <link rel="stylesheet" href="/static/css/app.css?v=152">
+  <link rel="stylesheet" href="/static/css/app.css?v=153">
   <link rel="stylesheet" href="/static/css/onboarding.css?v=152">
   <link rel="stylesheet" href="/static/vendor/xterm.min.css">
   <title>DeCloud</title>
@@ -853,6 +853,16 @@
   <div class="project-detail-content" id="project-detail-content"></div>
 </div>
 
+<!-- ═══ DOCKGE ═══ -->
+<div id="dockge-screen" class="screen">
+  <div class="app-header">
+    <button class="back-btn home-btn" data-onclick="c6e4dcec" aria-label="Home" title="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></button>
+    <h2 id="screen-title-dockge" class="screen-title"><span class="screen-title-icon"></span> Dockge</h2>
+    <a class="dockge-open-btn" href="http://192.168.8.124:5001" target="_blank" rel="noopener noreferrer" aria-label="Open Dockge in new tab" title="Open in new tab"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+  </div>
+  <iframe id="dockge-frame" class="dockge-frame" title="Dockge" data-src="http://192.168.8.124:5001" loading="lazy"></iframe>
+</div>
+
 <!-- ═══ BOOK SETTINGS MODAL ═══ -->
 <div id="settings-modal" class="modal">
   <div class="modal-content">
@@ -1044,10 +1054,10 @@
 <script src="/static/js/modules/auth.js?v=152"></script>
 <script src="/static/js/modules/netloc.js?v=152"></script>
 <script src="/static/js/modules/onboarding.js?v=152"></script>
-<script src="/static/js/modules/core.js?v=152"></script>
+<script src="/static/js/modules/core.js?v=153"></script>
 <script src="/static/js/handlers.js?v=152"></script>
 <script src="/static/js/modules/media-session.js?v=152"></script>
-<script src="/static/js/modules/home.js?v=152"></script>
+<script src="/static/js/modules/home.js?v=153"></script>
  <script src="/static/js/modules/liquid.js?v=152"></script>
  <script src="/static/js/modules/musicgen.js?v=152"></script>
  <script src="/static/js/modules/models.js?v=152"></script>
